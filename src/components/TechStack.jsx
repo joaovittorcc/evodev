@@ -6,13 +6,14 @@ function TechStack() {
     { name: 'React.js', category: 'Frontend' },
     { name: 'Node.js', category: 'Backend' },
     { name: 'Tailwind CSS', category: 'Styling' },
-    { name: 'PostgreSQL', category: 'Database' },
-    { name: 'Vercel/Netlify', category: 'Deploy' },
-    { name: 'RESTful/GraphQL', category: 'API' },
+    { name: 'RESTful / GraphQL', category: 'API' },
+    { name: 'Supabase · Neon · PostgreSQL', category: 'Banco de Dados' },
+    { name: 'Amazon AWS', category: 'Cloud & Infra' },
+    { name: 'Vercel + domínio próprio', category: 'Deploy' },
   ]
 
   return (
-    <section ref={ref} className="reveal max-w-6xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} id="stack" className="reveal scroll-mt-20 max-w-6xl mx-auto py-20 px-4 sm:py-32">
       <div className="bg-white/5 border border-white/10 rounded-xl p-12 sm:p-16 backdrop-blur-sm">
         <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-16">
           Stack Tecnológico

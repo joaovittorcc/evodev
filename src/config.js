@@ -2,7 +2,7 @@
 export const contact = {
   name: 'João Vittor Coelho Castro',
   studio: 'Evodev Studio',
-  location: 'Pires do Rio, GO',
+  location: 'Goiás',
   email: 'joaovittorcast68@gmail.com',
   phoneDisplay: '(62) 99644-1988',
   whatsappNumber: '5562996441988',

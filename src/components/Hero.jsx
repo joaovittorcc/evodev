@@ -2,7 +2,7 @@ import { whatsappUrl } from '../config'
 
 function Hero() {
   return (
-    <section className="max-w-6xl mx-auto text-center py-20 px-4 sm:py-32">
+    <section id="topo" className="max-w-6xl mx-auto text-center py-20 px-4 sm:py-32">
       <div className="text-white">
         <div className="flex items-center justify-center gap-4 mb-5">
           <span className="w-12 h-px bg-gradient-to-r from-transparent to-[#7FB7EA]/70" />

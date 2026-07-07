@@ -4,7 +4,7 @@ import { useReveal } from '../hooks/useReveal'
 function CTA() {
   const ref = useReveal()
   return (
-    <section ref={ref} className="reveal max-w-4xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} id="contato" className="reveal scroll-mt-20 max-w-4xl mx-auto py-20 px-4 sm:py-32">
       <div className="bg-white rounded-xl p-12 sm:p-16 shadow-2xl text-center">
         <h2 className="text-3xl sm:text-4xl font-bold text-[#042C53] mb-4">
           Pronto para começar?
@@ -25,7 +25,6 @@ function CTA() {
               active:translate-y-0 active:scale-[0.97]
               focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#378ADD] focus-visible:ring-offset-2"
           >
-            <span>📱</span>
             WhatsApp: {contact.phoneDisplay}
           </a>
 
@@ -37,7 +36,6 @@ function CTA() {
               active:translate-y-0 active:scale-[0.97]
               focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#378ADD] focus-visible:ring-offset-2"
           >
-            <span>✉️</span>
             {contact.email}
           </a>
         </div>

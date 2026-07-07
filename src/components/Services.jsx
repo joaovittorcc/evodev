@@ -8,38 +8,34 @@ function Services() {
       title: 'Landing Page',
       description: 'Páginas de alta conversão otimizadas para resultados',
       price: 'R$ 300',
-      priceNote: 'Valor base',
       deadline: '5-7 dias',
-      note: '*Customizável conforme escopo',
-      icon: '📱'
     },
     {
       title: 'Vitrine / Catálogo',
       description: 'Showcases profissionais do seu negócio online',
       price: 'R$ 800',
-      priceNote: 'Valor base',
       deadline: '7-10 dias',
-      note: '*Mais popular',
       isPopular: true,
-      icon: '🖼️'
     },
     {
       title: 'E-commerce',
       description: 'Lojas online completas com pagamento integrado',
-      price: 'R$ 1.5K+',
-      priceNote: 'Valor base',
+      price: 'R$ 1.500',
       deadline: '14-20 dias',
-      note: '*Conforme complexidade',
-      icon: '🛒'
-    }
+    },
   ]
 
   return (
-    <section ref={ref} className="reveal max-w-6xl mx-auto py-20 px-4 sm:py-32">
-      <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-16">
+    <section ref={ref} id="servicos" className="reveal scroll-mt-20 max-w-6xl mx-auto py-20 px-4 sm:py-32">
+      <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-4">
         Serviços
       </h2>
-      
+
+      <p className="text-white/70 text-center max-w-2xl mx-auto mb-16 leading-relaxed">
+        Valores mínimos para começar. O preço final varia conforme a complexidade e o
+        escopo de cada projeto — me chama pra um orçamento sob medida.
+      </p>
+
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {services.map((service) => (
           <ServiceCard key={service.title} {...service} />

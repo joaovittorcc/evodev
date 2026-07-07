@@ -8,8 +8,13 @@ export const contact = {
   whatsappNumber: '5562996441988',
 }
 
-export const whatsappUrl = `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(
-  'Olá João! Gostaria de conversar sobre um projeto.'
-)}`
+// Monta um link de WhatsApp com mensagem personalizada.
+export const waLink = (text = 'Olá João! Gostaria de conversar sobre um projeto.') =>
+  `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(text)}`
+
+export const whatsappUrl = waLink()
 
 export const mailtoUrl = `mailto:${contact.email}`
+
+// Chave do Web3Forms (grátis em https://web3forms.com — cadastre seu e-mail e cole a Access Key aqui).
+export const web3formsKey = 'COLE_SUA_ACCESS_KEY_AQUI'

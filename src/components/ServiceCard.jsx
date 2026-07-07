@@ -1,6 +1,10 @@
+import { waLink } from '../config'
+
 function ServiceCard({ title, description, price, deadline, isPopular }) {
+  const wa = waLink(`Olá João! Tenho interesse no serviço de ${title}.`)
+
   return (
-    <div className={`relative bg-white rounded-xl p-7 shadow-lg cursor-pointer
+    <div className={`relative bg-white rounded-xl p-7 shadow-lg
       transition-all duration-[250ms] ease-[cubic-bezier(0.4,0,0.2,1)]
       hover:-translate-y-1.5 hover:scale-[1.02]
       hover:shadow-[0_0_0_1px_rgba(55,138,221,0.35),0_20px_25px_-5px_rgba(0,0,0,0.12),0_12px_40px_rgba(55,138,221,0.28)]
@@ -36,6 +40,19 @@ function ServiceCard({ title, description, price, deadline, isPopular }) {
       <p className="text-xs text-gray-500 italic">
         Valor mínimo — ajustado conforme a complexidade do projeto.
       </p>
+
+      <a
+        href={wa}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={`mt-5 block text-center w-full px-4 py-2.5 rounded-lg font-semibold text-sm
+          transition-all duration-200
+          ${isPopular
+            ? 'bg-[#378ADD] text-white hover:bg-blue-600'
+            : 'border-2 border-[#378ADD] text-[#378ADD] hover:bg-[#378ADD] hover:text-white'}`}
+      >
+        Solicitar orçamento
+      </a>
     </div>
   )
 }

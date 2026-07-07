@@ -10,7 +10,7 @@ function About() {
   ]
 
   return (
-    <section ref={ref} id="sobre" className="reveal scroll-mt-20 max-w-4xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} id="sobre" className="reveal scroll-mt-20 max-w-4xl mx-auto py-14 px-4 sm:py-32">
       <div className="bg-white rounded-xl p-10 sm:p-14 shadow-2xl">
         <h2 className="text-3xl sm:text-4xl font-bold text-[#042C53] mb-4 text-center">
           Sobre

@@ -109,12 +109,12 @@ function Projects() {
   const ref = useReveal()
 
   return (
-    <section ref={ref} id="projetos" className="reveal scroll-mt-20 max-w-6xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} id="projetos" className="reveal scroll-mt-20 max-w-6xl mx-auto py-14 px-4 sm:py-32">
       <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-4">
         Projetos
       </h2>
 
-      <p className="text-white/70 text-center max-w-2xl mx-auto mb-16 leading-relaxed">
+      <p className="text-white/70 text-center max-w-2xl mx-auto mb-10 sm:mb-16 leading-relaxed">
         Alguns dos trabalhos e demonstrações que mostram o tipo de site que entrego.
       </p>
 

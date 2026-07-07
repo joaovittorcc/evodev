@@ -13,9 +13,9 @@ function TechStack() {
   ]
 
   return (
-    <section ref={ref} id="stack" className="reveal scroll-mt-20 max-w-6xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} id="stack" className="reveal scroll-mt-20 max-w-6xl mx-auto py-14 px-4 sm:py-32">
       <div className="bg-white/5 border border-white/10 rounded-xl p-12 sm:p-16 backdrop-blur-sm">
-        <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-16">
+        <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-10 sm:mb-16">
           Stack Tecnológico
         </h2>
         

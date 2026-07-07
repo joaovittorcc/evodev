@@ -7,6 +7,7 @@ import Process from './components/Process'
 import FAQ from './components/FAQ'
 import WhatsAppFloat from './components/WhatsAppFloat'
 import Services from './components/Services'
+import Maintenance from './components/Maintenance'
 import TechStack from './components/TechStack'
 import CTA from './components/CTA'
 import Footer from './components/Footer'
@@ -22,6 +23,7 @@ function App() {
         <Projects />
         <Process />
         <Services />
+        <Maintenance />
         <TechStack />
         <FAQ />
         <CTA />

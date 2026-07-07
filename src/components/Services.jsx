@@ -26,12 +26,12 @@ function Services() {
   ]
 
   return (
-    <section ref={ref} id="servicos" className="reveal scroll-mt-20 max-w-6xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} id="servicos" className="reveal scroll-mt-20 max-w-6xl mx-auto py-14 px-4 sm:py-32">
       <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-4">
         Serviços
       </h2>
 
-      <p className="text-white/70 text-center max-w-2xl mx-auto mb-16 leading-relaxed">
+      <p className="text-white/70 text-center max-w-2xl mx-auto mb-10 sm:mb-16 leading-relaxed">
         Valores mínimos para começar. O preço final varia conforme a complexidade e o
         escopo de cada projeto — me chama pra um orçamento sob medida.
       </p>

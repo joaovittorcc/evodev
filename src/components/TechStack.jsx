@@ -1,4 +1,7 @@
+import { useReveal } from '../hooks/useReveal'
+
 function TechStack() {
+  const ref = useReveal()
   const technologies = [
     { name: 'React.js', category: 'Frontend' },
     { name: 'Node.js', category: 'Backend' },
@@ -9,7 +12,7 @@ function TechStack() {
   ]
 
   return (
-    <section className="max-w-6xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} className="reveal max-w-6xl mx-auto py-20 px-4 sm:py-32">
       <div className="bg-white/5 border border-white/10 rounded-xl p-12 sm:p-16 backdrop-blur-sm">
         <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-16">
           Stack Tecnológico
@@ -19,7 +22,10 @@ function TechStack() {
           {technologies.map((tech) => (
             <div
               key={tech.name}
-              className="bg-white/8 border border-white/10 rounded-lg p-6 text-center hover:bg-white/12 transition-colors duration-200"
+              className="bg-white/[0.08] border border-white/10 rounded-lg p-6 text-center
+                transition-all duration-[250ms] ease-[cubic-bezier(0.4,0,0.2,1)]
+                hover:bg-white/[0.12] hover:border-[#378ADD]/50 hover:-translate-y-0.5
+                hover:shadow-[0_4px_20px_rgba(55,138,221,0.22)]"
             >
               <div className="text-[#378ADD] text-sm font-semibold mb-2">
                 {tech.category}

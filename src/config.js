@@ -4,8 +4,8 @@ export const contact = {
   studio: 'Evodev Studio',
   location: 'Pires do Rio, GO',
   email: 'joaovittorcast68@gmail.com',
-  phoneDisplay: '(62) 99644-2988',
-  whatsappNumber: '5562996442988',
+  phoneDisplay: '(62) 99644-1988',
+  whatsappNumber: '5562996441988',
 }
 
 export const whatsappUrl = `https://wa.me/${contact.whatsappNumber}?text=${encodeURIComponent(

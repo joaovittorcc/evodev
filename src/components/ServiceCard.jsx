@@ -9,9 +9,11 @@ function ServiceCard({
   icon 
 }) {
   return (
-    <div className={`bg-white rounded-xl p-7 shadow-lg transition-transform duration-200 hover:shadow-xl ${
-      isPopular ? 'ring-2 ring-[#378ADD]' : ''
-    }`}>
+    <div className={`bg-white rounded-xl p-7 shadow-lg cursor-pointer
+      transition-all duration-[250ms] ease-[cubic-bezier(0.4,0,0.2,1)]
+      hover:-translate-y-1.5 hover:scale-[1.02]
+      hover:shadow-[0_0_0_1px_rgba(55,138,221,0.35),0_20px_25px_-5px_rgba(0,0,0,0.12),0_12px_40px_rgba(55,138,221,0.28)]
+      ${isPopular ? 'ring-2 ring-[#378ADD]' : ''}`}>
       <div className="text-4xl mb-4 text-center">{icon}</div>
       
       <h3 className="text-xl font-semibold text-[#042C53] mb-3">

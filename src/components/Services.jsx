@@ -1,6 +1,8 @@
 import ServiceCard from './ServiceCard'
+import { useReveal } from '../hooks/useReveal'
 
 function Services() {
+  const ref = useReveal()
   const services = [
     {
       title: 'Landing Page',
@@ -33,7 +35,7 @@ function Services() {
   ]
 
   return (
-    <section className="max-w-6xl mx-auto py-20 px-4 sm:py-32">
+    <section ref={ref} className="reveal max-w-6xl mx-auto py-20 px-4 sm:py-32">
       <h2 className="text-4xl sm:text-5xl font-bold text-white text-center mb-16">
         Serviços
       </h2>

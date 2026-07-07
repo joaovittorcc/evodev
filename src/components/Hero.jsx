@@ -1,6 +1,6 @@
+import { whatsappUrl } from '../config'
+
 function Hero() {
-  const whatsappUrl = "https://wa.me/5562996442988?text=Olá%20João!%20Gostaria%20de%20conversar%20sobre%20um%20projeto.";
-  
   return (
     <section className="max-w-6xl mx-auto text-center py-20 px-4 sm:py-32">
       <div className="text-white">

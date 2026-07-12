@@ -3,6 +3,7 @@ import { useReveal } from '../hooks/useReveal'
 import Modal from './Modal'
 import DemoPlaceholder from './demo/DemoPlaceholder'
 import LandingDemo from './demo/LandingDemo'
+import CatalogDemo from './demo/CatalogDemo'
 
 /*
   Como adicionar um projeto:
@@ -26,7 +27,7 @@ const projects = [
     title: 'Vitrine / Catálogo — Demo',
     description: 'Catálogo digital de produtos com busca e layout responsivo, pronto para negócios sem loja online.',
     tags: ['React', 'Tailwind', 'Supabase'],
-    image: '',
+    image: '/projetos/construmax.png',
     demoKey: 'vitrine',
   },
   {
@@ -41,7 +42,7 @@ const projects = [
 // Troque cada entrada pelo componente real assim que a demo estiver pronta.
 const demoComponents = {
   landing: LandingDemo,
-  vitrine: DemoPlaceholder,
+  vitrine: CatalogDemo,
   ecommerce: DemoPlaceholder,
 }
 

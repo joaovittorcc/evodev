@@ -1,41 +1,51 @@
+import { useState } from 'react'
 import { useReveal } from '../hooks/useReveal'
+import Modal from './Modal'
+import DemoPlaceholder from './demo/DemoPlaceholder'
+import LandingDemo from './demo/LandingDemo'
 
 /*
   Como adicionar um projeto:
   1. Suba o print em public/projetos/ (ex: public/projetos/barbearia.png)
   2. Preencha image: '/projetos/barbearia.png'
-  3. Coloque o link do site no ar em liveUrl (ex: 'https://barbearia.vercel.app')
-  4. (Opcional) repoUrl com o link do GitHub
-  Enquanto liveUrl estiver vazio, o card mostra o selo "Em breve".
+  3. demoKey identifica qual componente de demo abrir (ver demoComponents abaixo)
+
+  Para plugar uma demo de verdade:
+  - Crie o componente em src/components/demo/ (ex: LandingDemo.jsx)
+  - Importe aqui e troque a entrada correspondente no objeto demoComponents
 */
 const projects = [
   {
     title: 'Landing Page — Demo',
     description: 'Página de captura para um serviço local, com foco em agendamento e conversão via WhatsApp.',
     tags: ['React', 'Tailwind', 'Vercel'],
-    image: '',
-    liveUrl: '',
-    repoUrl: '',
+    image: '/projetos/bella-studio.png',
+    demoKey: 'landing',
   },
   {
     title: 'Vitrine / Catálogo — Demo',
     description: 'Catálogo digital de produtos com busca e layout responsivo, pronto para negócios sem loja online.',
     tags: ['React', 'Tailwind', 'Supabase'],
     image: '',
-    liveUrl: '',
-    repoUrl: '',
+    demoKey: 'vitrine',
   },
   {
     title: 'E-commerce — Demo',
     description: 'Loja completa com carrinho e checkout integrado, pensada para pequenos lojistas.',
     tags: ['React', 'Node.js', 'PostgreSQL'],
     image: '',
-    liveUrl: '',
-    repoUrl: '',
+    demoKey: 'ecommerce',
   },
 ]
 
-function ProjectCard({ title, description, tags, image, liveUrl, repoUrl }) {
+// Troque cada entrada pelo componente real assim que a demo estiver pronta.
+const demoComponents = {
+  landing: LandingDemo,
+  vitrine: DemoPlaceholder,
+  ecommerce: DemoPlaceholder,
+}
+
+function ProjectCard({ title, description, tags, image, onOpenDemo }) {
   return (
     <div className="group bg-white rounded-xl overflow-hidden shadow-lg
       transition-all duration-[250ms] ease-[cubic-bezier(0.4,0,0.2,1)]
@@ -71,35 +81,14 @@ function ProjectCard({ title, description, tags, image, liveUrl, repoUrl }) {
           ))}
         </div>
 
-        <div className="flex items-center gap-3">
-          {liveUrl ? (
-            <a
-              href={liveUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm font-semibold text-white bg-[#378ADD] px-4 py-2 rounded-lg
-                transition-colors duration-200 hover:bg-blue-600"
-            >
-              Ver ao vivo
-            </a>
-          ) : (
-            <span className="text-xs font-semibold uppercase tracking-wide text-gray-400
-              border border-gray-200 px-3 py-2 rounded-lg">
-              Em breve
-            </span>
-          )}
-
-          {repoUrl && (
-            <a
-              href={repoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm font-semibold text-[#378ADD] hover:underline"
-            >
-              Código
-            </a>
-          )}
-        </div>
+        <button
+          type="button"
+          onClick={onOpenDemo}
+          className="block w-full text-center text-sm font-semibold text-white bg-[#042C53] px-4 py-2.5 rounded-lg
+            transition-colors duration-200 hover:bg-[#0C447C]"
+        >
+          Ver demo interativa
+        </button>
       </div>
     </div>
   )
@@ -107,6 +96,8 @@ function ProjectCard({ title, description, tags, image, liveUrl, repoUrl }) {
 
 function Projects() {
   const ref = useReveal()
+  const [openProject, setOpenProject] = useState(null)
+  const DemoComponent = openProject ? demoComponents[openProject.demoKey] : null
 
   return (
     <section ref={ref} id="projetos" className="reveal scroll-mt-20 max-w-6xl mx-auto py-14 px-4 sm:py-32">
@@ -120,9 +111,17 @@ function Projects() {
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
         {projects.map((project) => (
-          <ProjectCard key={project.title} {...project} />
+          <ProjectCard
+            key={project.title}
+            {...project}
+            onOpenDemo={() => setOpenProject(project)}
+          />
         ))}
       </div>
+
+      <Modal isOpen={!!openProject} onClose={() => setOpenProject(null)}>
+        {DemoComponent && <DemoComponent label={openProject.title} />}
+      </Modal>
     </section>
   )
 }

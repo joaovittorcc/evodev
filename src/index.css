@@ -67,6 +67,12 @@ a {
   transform: translateY(0);
 }
 
+/* Entrada do modal de demonstração */
+@keyframes modalIn {
+  from { opacity: 0; transform: scale(0.97) translateY(8px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
 /* ===== FIM ANIMAÇÕES ===== */
 
 @media (prefers-reduced-motion: reduce) {

@@ -4,7 +4,6 @@ import Hero from './components/Hero'
 import Guarantees from './components/Guarantees'
 import About from './components/About'
 import Projects from './components/Projects'
-import Testimonials from './components/Testimonials'
 import Process from './components/Process'
 import FAQ from './components/FAQ'
 import WhatsAppFloat from './components/WhatsAppFloat'
@@ -24,7 +23,6 @@ function App() {
         <Guarantees />
         <About />
         <Projects />
-        <Testimonials />
         <Process />
         <Services />
         <Maintenance />
